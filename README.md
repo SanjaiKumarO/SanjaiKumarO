@@ -65,6 +65,7 @@ An independent personal AI assistant project exploring intelligent agents, multi
 
 ### Currently Learning
 
+- Python Programming
 - Rust Programming
 - Machine Learning
 - AI Agent Architectures
